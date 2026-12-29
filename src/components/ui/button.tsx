@@ -16,6 +16,10 @@ const buttonVariants = cva(
         secondary: "bg-secondary text-secondary-foreground shadow-sm hover:bg-secondary/80",
         ghost: "hover:bg-accent hover:text-accent-foreground",
         link: "text-primary underline-offset-4 hover:underline",
+        story:
+          "rounded-full bg-primary text-primary-foreground font-sans font-medium tracking-wide shadow-paper transition-all duration-200 hover:-translate-y-0.5 hover:bg-primary/90 focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background",
+        storyGhost:
+          "rounded-full border border-foreground/35 bg-transparent text-foreground font-sans font-medium tracking-wide transition-all duration-200 hover:border-foreground/70 hover:bg-foreground/5 focus-visible:ring-2 focus-visible:ring-ring",
       },
       size: {
         default: "h-9 px-4 py-2",
@@ -26,6 +30,7 @@ const buttonVariants = cva(
         "icon-xs": "h-6 w-6 [&_svg]:size-3",
         "icon-sm": "h-8 w-8",
         "icon-lg": "h-10 w-10",
+        story: "h-[50px] px-8 text-[15px]",
       },
     },
     defaultVariants: {

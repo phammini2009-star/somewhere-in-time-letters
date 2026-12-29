@@ -32,6 +32,26 @@
  */
 
 @theme inline {
+  --font-display: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-type: "Special Elite", "Courier New", ui-monospace, monospace;
+  --color-paper: var(--paper);
+  --color-taupe: var(--taupe);
+  --color-mist: var(--mist);
+  --color-midnight: var(--midnight);
+  --color-starlight: var(--starlight);
+  --color-cream: var(--cream);
+  --color-ink: var(--ink);
+  --shadow-paper: var(--shadow-paper);
+  --shadow-lift: var(--shadow-lift);
+  --animate-page-in: page-in 1s ease-out both;
+  --animate-rise: rise 1.2s cubic-bezier(0.22, 0.61, 0.36, 1) both;
+  --animate-twinkle: twinkle 6s ease-in-out infinite;
+  --animate-drift: drift 240s linear infinite alternate;
+  --animate-shoot: shoot 16s ease-in infinite;
+  --animate-glow: glow 9s ease-in-out infinite;
+  --animate-line: line-cycle 4.6s ease-in-out both;
+  --animate-leak: leak 14s ease-in-out infinite alternate;
   --radius-sm: calc(var(--radius) - 4px);
   --radius-md: calc(var(--radius) - 2px);
   --radius-lg: var(--radius);
@@ -74,76 +94,77 @@
   --color-sidebar-ring: var(--sidebar-ring);
 }
 
+
+/* Palette — SOMEWHERE IN TIME
+   Cream #F2EBDD · Taupe #B8A994 · Brown #55483D · Muted Blue #71879A · Midnight #263849 · Starlight #D9C9AA */
 :root {
-  --radius: 0.625rem;
-  --background: oklch(1 0 0);
-  --foreground: oklch(0.129 0.042 264.695);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.129 0.042 264.695);
+  --radius: 0.5rem;
+  --cream: oklch(0.942 0.02 84.6);
+  --paper: oklch(0.972 0.014 86);
+  --taupe: oklch(0.742 0.034 76.3);
+  --ink: oklch(0.412 0.025 62.3);
+  --mist: oklch(0.613 0.038 244.5);
+  --midnight: oklch(0.333 0.038 247.6);
+  --starlight: oklch(0.841 0.045 83.9);
+
+  --background: var(--cream);
+  --foreground: oklch(0.33 0.025 62);
+  --card: var(--paper);
+  --card-foreground: var(--foreground);
   --popover: var(--card);
   --popover-foreground: var(--card-foreground);
-  --primary: oklch(0.208 0.042 265.755);
-  --primary-foreground: oklch(0.984 0.003 247.858);
-  --secondary: oklch(0.968 0.007 247.896);
-  --secondary-foreground: oklch(0.208 0.042 265.755);
-  --muted: oklch(0.968 0.007 247.896);
-  --muted-foreground: oklch(0.554 0.046 257.417);
-  --accent: oklch(0.968 0.007 247.896);
-  --accent-foreground: oklch(0.208 0.042 265.755);
-  --destructive: oklch(0.577 0.245 27.325);
-  --destructive-foreground: oklch(0.984 0.003 247.858);
-  --border: oklch(0.929 0.013 255.508);
-  --input: oklch(0.929 0.013 255.508);
-  --ring: oklch(0.704 0.04 256.788);
-  --chart-1: oklch(0.646 0.222 41.116);
-  --chart-2: oklch(0.6 0.118 184.704);
-  --chart-3: oklch(0.398 0.07 227.392);
-  --chart-4: oklch(0.828 0.189 84.429);
-  --chart-5: oklch(0.769 0.188 70.08);
-  --sidebar: oklch(0.984 0.003 247.858);
-  --sidebar-foreground: oklch(0.129 0.042 264.695);
-  --sidebar-primary: oklch(0.208 0.042 265.755);
-  --sidebar-primary-foreground: oklch(0.984 0.003 247.858);
-  --sidebar-accent: oklch(0.968 0.007 247.896);
-  --sidebar-accent-foreground: oklch(0.208 0.042 265.755);
-  --sidebar-border: oklch(0.929 0.013 255.508);
-  --sidebar-ring: oklch(0.704 0.04 256.788);
+  --primary: var(--ink);
+  --primary-foreground: var(--cream);
+  --secondary: oklch(0.9 0.025 82);
+  --secondary-foreground: var(--foreground);
+  --muted: oklch(0.905 0.024 82);
+  --muted-foreground: oklch(0.47 0.025 65);
+  --accent: var(--starlight);
+  --accent-foreground: var(--foreground);
+  --destructive: oklch(0.5 0.14 30);
+  --destructive-foreground: var(--cream);
+  --border: oklch(0.742 0.034 76.3 / 55%);
+  --input: oklch(0.742 0.034 76.3 / 80%);
+  --ring: var(--mist);
+  --chart-1: var(--ink);
+  --chart-2: var(--mist);
+  --chart-3: var(--midnight);
+  --chart-4: var(--starlight);
+  --chart-5: var(--taupe);
+  --sidebar: var(--paper);
+  --sidebar-foreground: var(--foreground);
+  --sidebar-primary: var(--ink);
+  --sidebar-primary-foreground: var(--cream);
+  --sidebar-accent: var(--secondary);
+  --sidebar-accent-foreground: var(--foreground);
+  --sidebar-border: var(--border);
+  --sidebar-ring: var(--ring);
+
+  --shadow-paper: 0 1px 0 oklch(1 0 0 / 60%) inset, 0 18px 40px -24px oklch(0.33 0.03 62 / 45%),
+    0 2px 6px -2px oklch(0.33 0.03 62 / 18%);
+  --shadow-lift: 0 30px 60px -30px oklch(0.2 0.03 250 / 70%), 0 6px 18px -8px oklch(0.2 0.03 250 / 40%);
 }
 
-.dark {
+/* Night scenes (introduction, closing): the same tokens, seen after dark. */
+.night {
   color-scheme: dark;
-  --background: oklch(0.129 0.042 264.695);
-  --foreground: oklch(0.984 0.003 247.858);
-  --card: oklch(0.208 0.042 265.755);
-  --card-foreground: oklch(0.984 0.003 247.858);
-  --popover: var(--card);
-  --popover-foreground: var(--card-foreground);
-  --primary: oklch(0.929 0.013 255.508);
-  --primary-foreground: oklch(0.208 0.042 265.755);
-  --secondary: oklch(0.279 0.041 260.031);
-  --secondary-foreground: oklch(0.984 0.003 247.858);
-  --muted: oklch(0.279 0.041 260.031);
-  --muted-foreground: oklch(0.704 0.04 256.788);
-  --accent: oklch(0.279 0.041 260.031);
-  --accent-foreground: oklch(0.984 0.003 247.858);
-  --destructive: oklch(0.704 0.191 22.216);
-  --destructive-foreground: oklch(0.984 0.003 247.858);
-  --border: oklch(1 0 0 / 10%);
-  --input: oklch(1 0 0 / 15%);
-  --ring: oklch(0.551 0.027 264.364);
-  --chart-1: oklch(0.488 0.243 264.376);
-  --chart-2: oklch(0.696 0.17 162.48);
-  --chart-3: oklch(0.769 0.188 70.08);
-  --chart-4: oklch(0.627 0.265 303.9);
-  --chart-5: oklch(0.645 0.246 16.439);
-  --sidebar: oklch(0.208 0.042 265.755);
-  --sidebar-foreground: oklch(0.984 0.003 247.858);
-  --sidebar-primary: oklch(0.488 0.243 264.376);
-  --sidebar-primary-foreground: oklch(0.984 0.003 247.858);
-  --sidebar-accent: oklch(0.279 0.041 260.031);
-  --sidebar-accent-foreground: oklch(0.984 0.003 247.858);
-  --sidebar-border: oklch(1 0 0 / 10%);
-  --sidebar-ring: oklch(0.551 0.027 264.364);
+  --background: var(--midnight);
+  --foreground: var(--cream);
+  --card: oklch(0.29 0.036 248);
+  --card-foreground: var(--cream);
+  --primary: var(--starlight);
+  --primary-foreground: oklch(0.25 0.035 248);
+  --secondary: oklch(0.4 0.04 247);
+  --secondary-foreground: var(--cream);
+  --muted: oklch(0.38 0.038 247);
+  --muted-foreground: oklch(0.83 0.03 240);
+  --accent: var(--starlight);
+  --accent-foreground: oklch(0.25 0.035 248);
+  --border: oklch(0.942 0.02 84.6 / 22%);
+  --input: oklch(0.942 0.02 84.6 / 30%);
+  --ring: var(--starlight);
+  background-color: var(--background);
+  color: var(--foreground);
 }
 
 @layer base {
@@ -151,8 +172,204 @@
     border-color: var(--color-border);
   }
 
+  /* The page behind a scene matches its tone, so scenes fade from and to their own colour. */
+  html {
+    background-color: var(--cream);
+    scroll-behavior: smooth;
+  }
+
+  html:has(main[data-tone="night"]) {
+    background-color: var(--midnight);
+  }
+
   body {
-    background-color: var(--color-background);
+    background-color: transparent;
     color: var(--color-foreground);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    transition: opacity 0.55s ease;
+  }
+
+  html.story-leaving body {
+    opacity: 0;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    letter-spacing: -0.02em;
+  }
+
+  ::selection {
+    background-color: var(--starlight);
+    color: oklch(0.25 0.035 248);
+  }
+}
+
+/* Film grain: a fixed, non-interactive veil over a scene. */
+@utility grain {
+  position: relative;
+  isolation: isolate;
+  &::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 50;
+    pointer-events: none;
+    opacity: 0.2;
+    mix-blend-mode: soft-light;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.5 0 0 0 0 0.5 0 0 0 0 0.5 0 0 0 1 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+}
+
+/* Paper fibre texture for cream reading pages. */
+@utility paper-texture {
+  background-image:
+    radial-gradient(120% 80% at 50% 0%, oklch(1 0 0 / 45%), transparent 60%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.035 0.6' numOctaves='3' seed='4'/%3E%3CfeColorMatrix values='0 0 0 0 0.33 0 0 0 0 0.28 0 0 0 0 0.24 0 0 0 0.07 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23p)'/%3E%3C/svg%3E");
+}
+
+/* Ruled journal lines behind a textarea. */
+@utility ruled {
+  line-height: 2rem;
+  background-image: repeating-linear-gradient(
+    to bottom,
+    transparent 0,
+    transparent calc(2rem - 1px),
+    oklch(0.742 0.034 76.3 / 45%) calc(2rem - 1px),
+    oklch(0.742 0.034 76.3 / 45%) 2rem
+  );
+  background-attachment: local;
+  background-position: 0 0.75rem;
+}
+
+/* Sprocket holes along a strip of film. */
+@utility sprockets {
+  height: 14px;
+  background-image: radial-gradient(circle, transparent 0, transparent 0),
+    repeating-linear-gradient(
+      to right,
+      transparent 0 10px,
+      oklch(0.942 0.02 84.6 / 78%) 10px 22px,
+      transparent 22px 32px
+    );
+  background-size: auto, 32px 8px;
+  background-repeat: repeat-x;
+  background-position: 0 center;
+  border-radius: 2px;
+}
+
+@utility type-caption {
+  font-family: var(--font-type);
+  font-size: 0.75rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+@keyframes page-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+    filter: blur(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+    filter: blur(0);
+  }
+}
+@keyframes twinkle {
+  0%,
+  100% {
+    opacity: var(--o, 0.8);
+  }
+  50% {
+    opacity: calc(var(--o, 0.8) * 0.3);
+  }
+}
+@keyframes drift {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-3%, -2%, 0);
+  }
+}
+@keyframes shoot {
+  0%,
+  86% {
+    opacity: 0;
+    transform: translate3d(0, 0, 0) rotate(-24deg);
+  }
+  88% {
+    opacity: 1;
+  }
+  94% {
+    opacity: 0;
+    transform: translate3d(-46vw, 20vw, 0) rotate(-24deg);
+  }
+  100% {
+    opacity: 0;
+    transform: translate3d(-46vw, 20vw, 0) rotate(-24deg);
+  }
+}
+@keyframes glow {
+  0%,
+  100% {
+    opacity: 0.55;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.8;
+    transform: scale(1.06);
+  }
+}
+@keyframes line-cycle {
+  0% {
+    opacity: 0;
+    transform: translateY(10px);
+    filter: blur(4px);
+  }
+  28%,
+  76% {
+    opacity: 1;
+    transform: translateY(0);
+    filter: blur(0);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-6px);
+    filter: blur(3px);
+  }
+}
+@keyframes leak {
+  from {
+    transform: translateX(-12%) rotate(8deg);
+    opacity: 0.25;
+  }
+  to {
+    transform: translateX(14%) rotate(-6deg);
+    opacity: 0.6;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    animation-delay: 0s !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
   }
 }

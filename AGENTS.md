@@ -28,3 +28,10 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+
+- All of Ha's words and media paths live in `src/content/letter.ts`; screens read from it and never hard-code letter content. Why: the placeholders get replaced without touching layout code.
+- Night scenes wrap in the `.night` class (via `<Scene tone="night">`), which re-points the semantic tokens; components use semantic tokens only. Why: one component set works on cream and midnight.
+- Replies and voice files are reachable only through server functions in `src/lib/replies.functions.ts` using the service-role client; the tables and bucket grant nothing to the public key. Why: the reader is gated by an app-checked password, which the database cannot see.
+- Story pages move on with `StoryLink` / `useStoryNavigate` from `src/components/story/Shell.tsx`. Why: every scene change shares the same slow fade.
