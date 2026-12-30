@@ -35,7 +35,7 @@ function Introduction() {
           <h1 className="mt-6 animate-rise text-[3.25rem] font-light leading-[0.98] [animation-delay:500ms] md:text-7xl lg:text-[5.5rem]">
             Hello,
             <br />
-            it’s me.
+            it’s me - Minnie 
           </h1>
           <Constellation className="mt-8 w-48 animate-rise [animation-delay:800ms] md:w-64" />
           <p className="mt-8 max-w-sm animate-rise text-lg leading-relaxed text-muted-foreground [animation-delay:1000ms]">
