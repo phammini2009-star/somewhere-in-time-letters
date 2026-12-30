@@ -51,7 +51,7 @@ export const letter = {
     /** Ha's voice letter. Leave null to show the placeholder player. */
     audioSrc: null as string | null,
     placeholderDuration: 154,
-    greeting: "Dear anh,",
+    greeting: "Dear you,",
     opening: "Hiii, chào anh ạ! Em là bé Hà dễ thương nì, hihi.",
     paragraphs: [
       "[ First paragraph of the letter — how this year began, and where you came into it. ]",
