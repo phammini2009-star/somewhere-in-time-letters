@@ -3,6 +3,7 @@
  * words, and point the `src` fields at the real video, voice recording and photographs.
  */
 
+import memory01 from "@/assets/memory-01.png.asset.json";
 import memory02 from "@/assets/memory-02.png.asset.json";
 
 type Memory = {
@@ -32,8 +33,10 @@ export const letter = {
 
   memories: [
     {
-      src: null as string | null,
-      alt: "First photograph",
+      src: memory01.url,
+      shape: "landscape",
+      focus: "70% 50%",
+      alt: "Two characters sitting together on a flower swing in a lilac hall",
       caption: "[ Caption for the first photograph ]",
       date: "-- / -- / 2026",
       note: "[ A small note about this moment — where it was, and why it stayed with me. ]",
