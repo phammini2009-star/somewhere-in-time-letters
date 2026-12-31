@@ -86,7 +86,7 @@ function Memories() {
           </blockquote>
           <div className="mt-12 flex justify-center">
             <Button asChild variant="story" size="story" className="w-full sm:w-auto">
-              <StoryLink to="/voice">Continue reading</StoryLink>
+              <StoryLink to="/voice">Tiếp iiii</StoryLink>
             </Button>
           </div>
         </Reveal>
