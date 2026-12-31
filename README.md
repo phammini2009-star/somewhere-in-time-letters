@@ -269,21 +269,6 @@ Create editable text placeholders for the personal letter.
 
 Audio player:
 
-- Play and pause buttons.
-- Audio progress bar.
-- Waveform visualization.
-- Current time and total duration.
-- Small audio cover illustration.
-- A label: “A little voice from me.”
-
-
-Transcript:
-
-- Display the written transcript below the audio player.
-- Use typewriter-style typography for selected sentences.
-- Allow the transcript section to expand and collapse.
-- Highlight important sentences with a subtle background.
-
 
 import { useRef, useState } from "react";
 
