@@ -89,7 +89,7 @@ export function VideoFrame({
               </div>
             </SeekBar>
             <span className="font-type text-[11px] tabular-nums text-cream/90">
-              {formatTime(current)} / {formatTime(duration)}
+              {"\n"}
             </span>
           </div>
         </div>
