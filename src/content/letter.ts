@@ -5,6 +5,7 @@
 
 import memory01 from "@/assets/memory-01.png.asset.json";
 import memory02 from "@/assets/memory-02.png.asset.json";
+import memory03 from "@/assets/memory-03.png.asset.json";
 
 type Memory = {
   src: string | null;
@@ -51,8 +52,9 @@ export const letter = {
       note: "[ A small note about this moment — something I never said out loud. ]",
     },
     {
-      src: null as string | null,
-      alt: "Third photograph",
+      src: memory03.url,
+      focus: "92% 50%",
+      alt: "Two characters in white standing close together in a sunny meadow",
       caption: "[ Caption for the third photograph ]",
       date: "-- / -- / 2026",
       note: "[ A small note about this moment — the little detail I still remember. ]",
