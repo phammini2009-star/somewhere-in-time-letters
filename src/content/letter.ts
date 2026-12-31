@@ -3,8 +3,6 @@
 - words, and point the `src` fields at the real video, voice recording and photographs.
  */
 
-import introStill from "@/assets/intro-video-still.jpg.asset.json";
-import introVideo from "@/assets/intro-video.mp4.asset.json";
 import memory01 from "@/assets/memory-01.png.asset.json";
 import memory02 from "@/assets/memory-02.png.asset.json";
 import memory03 from "@/assets/memory-03.png.asset.json";
@@ -29,8 +27,8 @@ export const letter = {
 
   intro: {
     /** Ha's introduction video. Leave null to show the placeholder frame. */
-    videoSrc: introVideo.url as string | null,
-    videoPoster: introStill.url as string | null,
+    videoSrc: "/intro.mp4" as string | null,
+    videoPoster: null as string | null,
     /** Length shown while there is no real video, in seconds. */
     placeholderDuration: 48,
   },
