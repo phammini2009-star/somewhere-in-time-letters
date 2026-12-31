@@ -69,7 +69,7 @@ export const letter = {
       alt: "A call history showing hours-long calls, day after day",
       caption: "quá nhiều nhuônnnn",
       date: "2026",
-      note: "từ tháng 2 đến 12/2026",
+      note: "Quá nhiều cuộc gọi discord từ tháng 2 đến 12/2026 nhuônnn.",
     },
   ] as Memory[],
 
