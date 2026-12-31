@@ -42,7 +42,7 @@ export const letter = {
       focus: "70% 50%",
       alt: "Two characters sitting together on a flower swing in a lilac hall",
       caption: "",
-      date: "-- / -- / 2026",
+      date: "2026",
       note: "cảm ơn anh vì đã chơi game với em ạ ",
     },
     {
