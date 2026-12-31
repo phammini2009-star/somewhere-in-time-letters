@@ -56,6 +56,8 @@ function Memories() {
                     caption={memory.caption}
                     date={memory.date}
                     frame={frame}
+                    shape={memory.shape}
+                    focus={memory.focus}
                     className={cn(
                       "mx-auto w-full max-w-[320px] md:col-span-5 md:max-w-none",
                       tilts[i % tilts.length],

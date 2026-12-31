@@ -9,6 +9,8 @@ export function Polaroid({
   caption,
   date,
   frame,
+  shape = "portrait",
+  focus,
   className,
 }: {
   src: string | null;
@@ -17,13 +19,22 @@ export function Polaroid({
   date?: string;
   /** Contact-sheet frame number, e.g. "03A". */
   frame: string;
+  shape?: "portrait" | "landscape" | undefined;
+  /** CSS object-position for the photograph. */
+  focus?: string | undefined;
   className?: string;
 }) {
   return (
     <figure className={cn("grain bg-paper p-3 pb-5 shadow-paper ring-1 ring-taupe/30 md:p-4 md:pb-6", className)}>
-      <div className="relative aspect-[4/5] overflow-hidden bg-secondary">
+      <div className={cn("relative overflow-hidden bg-secondary", shape === "landscape" ? "aspect-[3/2]" : "aspect-[4/5]")}>
         {src ? (
-          <img src={src} alt={alt} loading="lazy" className="absolute inset-0 size-full object-cover sepia-[0.15]" />
+          <img
+            src={src}
+            alt={alt}
+            loading="lazy"
+            style={focus ? { objectPosition: focus } : undefined}
+            className="absolute inset-0 size-full object-cover sepia-[0.15]"
+          />
         ) : (
           <div className="absolute inset-0 flex flex-col items-center justify-center gap-3 bg-[radial-gradient(120%_90%_at_30%_15%,oklch(0.86_0.03_82),oklch(0.76_0.035_78))] text-ink/70">
             <ImageIcon aria-hidden className="size-7" strokeWidth={1.25} />

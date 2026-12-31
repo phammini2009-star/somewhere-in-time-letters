@@ -3,6 +3,20 @@
  * words, and point the `src` fields at the real video, voice recording and photographs.
  */
 
+import memory02 from "@/assets/memory-02.png.asset.json";
+
+type Memory = {
+  src: string | null;
+  alt: string;
+  caption: string;
+  date: string;
+  note: string;
+  /** Use "landscape" for wide photographs so less of them is cropped. */
+  shape?: "portrait" | "landscape";
+  /** Which part of the photograph stays in view, e.g. "62% 50%". */
+  focus?: string;
+};
+
 export const letter = {
   year: "2026",
   from: "Ha",
@@ -25,8 +39,10 @@ export const letter = {
       note: "[ A small note about this moment — where it was, and why it stayed with me. ]",
     },
     {
-      src: null as string | null,
-      alt: "Second photograph",
+      src: memory02.url,
+      shape: "landscape",
+      focus: "62% 50%",
+      alt: "Two characters standing side by side above the sea at night",
       caption: "[ Caption for the second photograph ]",
       date: "-- / -- / 2026",
       note: "[ A small note about this moment — something I never said out loud. ]",
@@ -45,7 +61,7 @@ export const letter = {
       date: "-- / -- / 2026",
       note: "[ A small note about this moment — what I would like to keep from it. ]",
     },
-  ],
+  ] as Memory[],
 
   voice: {
     /** Ha's voice letter. Leave null to show the placeholder player. */
