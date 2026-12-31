@@ -43,7 +43,7 @@ function Introduction() {
           </p>
           <div className="mt-10 hidden animate-rise [animation-delay:1300ms] lg:block">
             <Button asChild variant="story" size="story">
-              <StoryLink to="/letter">Continue</StoryLink>
+              <StoryLink to="/letter">Tiếp nè</StoryLink>
             </Button>
           </div>
         </div>
@@ -56,10 +56,10 @@ function Introduction() {
             title="Ha’s introduction video"
             className="lg:rotate-[1.2deg]"
           />
-          <p className="mt-5 text-center font-type text-sm text-muted-foreground">Press play and take your time.</p>
+          <p className="mt-5 text-center font-type text-sm text-muted-foreground">Press play and take your time. Thank for watching my video :33</p>
           <div className="mt-8 lg:hidden">
             <Button asChild variant="story" size="story" className="w-full">
-              <StoryLink to="/letter">Continue</StoryLink>
+              <StoryLink to="/letter">Tiếp nè</StoryLink>
             </Button>
           </div>
         </div>
