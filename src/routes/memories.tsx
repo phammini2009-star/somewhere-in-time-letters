@@ -40,7 +40,7 @@ function Memories() {
 
         <div className="mt-12 flex items-center gap-5">
           <FilmStrip frames={letter.memories.length + 2} className="w-full max-w-[340px] -rotate-1" />
-          <Eyebrow className="hidden sm:block">Contact sheet · roll 01 · {letter.year}</Eyebrow>
+          <Eyebrow className="hidden sm:block">MỘT CHÚT ẢNH Ạ · ROLL 01 · {letter.year}</Eyebrow>
         </div>
 
         <ol className="mt-16 space-y-20 md:mt-24 md:space-y-28">
